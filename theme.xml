@@ -717,6 +717,27 @@
                 }
                 </script>
               </b:if>
+
+              <b:comment> Schema for All Tools Page </b:comment>
+              <b:if cond='data:blog.url == data:blog.canonicalHomepageUrl + &quot;p/all-tools.html&quot;'>
+                <script type='application/ld+json'>{
+                  &quot;@context&quot;: &quot;https://schema.org&quot;,
+                  &quot;@type&quot;: &quot;ItemList&quot;,
+                  &quot;name&quot;: &quot;Available Tools&quot;,
+                  &quot;description&quot;: &quot;A list of all available online media tools.&quot;,
+                  &quot;itemListElement&quot;: [
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;YouTube to MP3&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/youtube-to-mp3.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;YouTube to MP4&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/youtube-to-mp4.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;YouTube Cutter&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/youtube-cutter.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:4,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;Thumbnail Downloader&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/thumbnail-downloader.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:5,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;TikTok Downloader&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/tiktok-downloader.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:6,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;Instagram Downloader&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/instagram-downloader.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:7,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;Twitter Video Downloader&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/twitter-video-downloader.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:8,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;Facebook Video Downloader&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/facebook-video-downloader.html&quot;}},
+                    {&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:9,&quot;item&quot;:{&quot;@type&quot;:&quot;SoftwareApplication&quot;,&quot;name&quot;:&quot;And Many More...&quot;,&quot;url&quot;:&quot;<data:blog.canonicalHomepageUrl/>p/all-tools.html&quot;}}
+                  ]
+                }</script>
+              </b:if>
           </b:widget-setting>
         </b:widget-settings>
         <b:includable id='main'>
@@ -836,6 +857,7 @@
                 <b:includable id='main'><data:content/></b:includable>
               </b:widget>
             </b:section>
+            <b:section class='homepage-ads' id='homepage-ads1' maxwidgets='1' showaddelement='yes'/>
             <b:section class='homepage-tools' id='homepage-tools' maxwidgets='1' showaddelement='yes'>
               <b:widget id='HTML2' locked='false' title='Homepage Tools' type='HTML' version='2'>
                 <b:widget-settings>
@@ -859,6 +881,7 @@
                 <b:includable id='main'><data:content/></b:includable>
               </b:widget>
             </b:section>
+            <b:section class='tool-page-ads' id='tool-page-ads1' maxwidgets='1' showaddelement='yes'/>
             <b:section class='homepage-features' id='homepage-features' maxwidgets='1' showaddelement='yes'>
               <b:widget id='HTML3' locked='false' title='Homepage Features' type='HTML' version='2'>
                 <b:widget-settings>
@@ -1223,7 +1246,7 @@
           <b:if cond='data:post.thumbnailUrl'>
             <div class='mobile-index-thumbnail'>
               <div class='Image'>
-                <img expr:src='data:post.thumbnailUrl'/>
+                <img expr:src='data:post.thumbnailUrl' loading='lazy'/>
               </div>
             </div>
           </b:if>
@@ -1514,7 +1537,7 @@
       <b:if cond='data:post.authorAboutMe'>
         <div class='author-profile' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
           <b:if cond='data:post.authorPhoto.url'>
-            <img expr:src='data:post.authorPhoto.url' itemprop='image' width='50px'/>
+            <img expr:src='data:post.authorPhoto.url' itemprop='image' loading='lazy' width='50px'/>
           </b:if>
           <div>
             <a class='g-profile' expr:href='data:post.authorProfileUrl' itemprop='url' rel='author' title='author profile'>
