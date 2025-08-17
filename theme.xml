@@ -1,0 +1,1959 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+<head>
+    <!-- Your existing head content (Analytics, Meta Tags, etc.) -->
+    <script type='text/javascript'>
+        var _iub = _iub || [];
+        _iub.csConfiguration = {
+            &quot;siteld&quot;: 4165099,
+            &quot;cookiePolicyId&quot;: 96433425,
+            &quot;lang&quot;: &quot;en&quot;,
+            &quot;storage&quot;: {
+                &quot;useSiteld&quot;: true
+            }
+        };
+    </script>
+    <script src='https://cs.iubenda.com/autoblocking/4165099.js' type='text/javascript'/>
+    <script src='//cdn.iubenda.com/cs/gpp/stub.js' type='text/javascript'/>
+    <script async='async' charset='UTF-8' src='//cdn.iubenda.com/cs/iubenda_cs.js' type='text/javascript'/>
+    <script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-P86CB6RBNP'/>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag(&#39;js&#39;, new Date());
+        gtag(&#39;config&#39;, &#39;G-P86CB6RBNP&#39;);
+    </script>
+    <meta charset='utf-8'/>
+    <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+    <b:include data='blog' name='all-head-content'/>
+    <title>YtMp3 Tool | Fast YouTube to MP3 &amp; MP4 Converter</title>
+    <meta content='Fast, free, and safe YouTube to MP3 converter. Download high-quality 320kbps MP3 and MP4 from YouTube videos instantly with YtMp3 Tool. No ads, no registration.' name='description'/>
+    <script type='application/ld+json'>
+        {
+            &quot;@context&quot;: &quot;https://schema.org&quot;,
+            &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+            &quot;name&quot;: &quot;YtMp3 Tool&quot;,
+            &quot;applicationCategory&quot;: &quot;MultimediaApplication&quot;,
+            &quot;operatingSystem&quot;: &quot;Web&quot;,
+            &quot;description&quot;: &quot;A free online tool to convert YouTube videos to MP3 (320kbps) and MP4 formats quickly and safely.&quot;,
+            &quot;url&quot;: &quot;https://ytmp3tool.com&quot;,
+            &quot;offers&quot;: {
+                &quot;@type&quot;: &quot;Offer&quot;,
+                &quot;price&quot;: &quot;0&quot;,
+                &quot;priceCurrency&quot;: &quot;USD&quot;
+            },
+            &quot;aggregateRating&quot;: {
+                &quot;@type&quot;: &quot;AggregateRating&quot;,
+                &quot;ratingValue&quot;: &quot;4.8&quot;,
+                &quot;reviewCount&quot;: &quot;250&quot;
+            },
+            &quot;keywords&quot;: &quot;ytmp3tool, youtube to mp3, youtube converter, ytmp3, 320kbps mp3&quot;
+        }
+    </script>
+    <link href='https://fonts.googleapis.com' rel='preconnect'/>
+    <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+    <link href='https://fonts.googleapis.com/css?family=Inter:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/>
+    <b:skin><![CDATA[
+
+        /* ===== Modern Intuitive Design ===== */
+        :root {
+            --primary: #4361ee;
+            --primary-light: #4cc9f0;
+            --primary-dark: #3a56d4;
+            --accent: #f72585;
+            --text: #2b2d42;
+            --text-light: #8d99ae;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --border: #e9ecef;
+            --radius-lg: 16px;
+            --radius-md: 12px;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+            --transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+        }
+
+        html[data-theme='dark'] {
+            --text: #edf2f4;
+            --text-light: #adb5bd;
+            --bg: #141824;
+            --card-bg: #202637;
+            --border: #333a55;
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        /* ===== Base Styles ===== */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        /* ===== Layout Structure ===== */
+        .app-container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ===== Header ===== */
+        .app-header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-content {
+            width: min(100% - 2rem, 1200px);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: white;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .theme-toggle-btn {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 99px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s;
+        }
+
+        .theme-toggle-btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .theme-toggle-btn svg {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+
+        html[data-theme='light'] .moon-icon,
+        html:not([data-theme]) .moon-icon {
+            display: none;
+        }
+
+        html[data-theme='dark'] .sun-icon {
+            display: none;
+        }
+
+        .desktop-nav {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .desktop-nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+        .desktop-nav a:hover {
+            background-color: rgba(255,255,255,0.15);
+        }
+        .desktop-nav a.active {
+            font-weight: 600;
+            color: var(--primary-light);
+        }
+
+        /* Hamburger Menu Styles */
+        .hamburger-menu {
+            display: none;
+            flex-direction: column;
+            justify-content: space-around;
+            width: 2rem;
+            height: 2rem;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            z-index: 10;
+        }
+
+        .hamburger-menu .bar {
+            width: 2rem;
+            height: 0.25rem;
+            background: white;
+            border-radius: 10px;
+            transition: all 0.3s linear;
+        }
+
+        /* Mobile Navigation Panel Styles */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 250px;
+            height: 100vh;
+            background: #2b2d42;
+            padding-top: 5rem;
+            transition: right 0.3s ease-in-out;
+            z-index: 999;
+        }
+
+        .mobile-nav.open {
+            right: 0;
+            display: block;
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 1rem 2rem;
+            color: var(--primary-light);
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+
+        .mobile-nav a:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            width: min(100% - 2rem, 800px);
+            margin: 2rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        /* All other existing styles for converter, cards, etc. */
+        .converter-card,
+        .content-section {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border);
+        }
+
+        .card-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .card-title {
+            font-size: 2rem;
+            margin: 0 0 0.75rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .card-subtitle {
+            color: var(--text-light);
+            margin: 0 auto;
+            font-size: 1.1rem;
+            max-width: 80%;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        #videoUrl {
+            width: 100%;
+            padding: 1.25rem 1.5rem 1.25rem 3.5rem;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            transition: var(--transition);
+            box-sizing: border-box;
+        }
+
+        #videoUrl:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.15);
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1.25rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-light);
+            font-size: 1.25rem;
+            pointer-events: none;
+        }
+
+        .format-options {
+            display: flex;
+            justify-content: center;
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        .format-btn {
+            padding: 1rem 1.75rem;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            background: white;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+            flex: 1;
+            max-width: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .format-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .format-btn.selected {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 4px 12px rgba(67, 97, 238, 0.2);
+        }
+
+        .convert-btn {
+            width: 100%;
+            padding: 1.25rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: var(--radius-md);
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .convert-btn:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(67, 97, 238, 0.3);
+        }
+
+        .convert-btn:disabled {
+            background: #e9ecef;
+            color: #adb5bd;
+            cursor: not-allowed;
+        }
+
+        #button-container {
+            width: 100%;
+            margin-top: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            min-height: 100px;
+        }
+
+        .api-button {
+            width: 100%;
+            max-width: 320px;
+            height: 70px;
+            border: none;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .url-display {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            word-break: break-all;
+        }
+
+        .status-message {
+            padding: 1rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            font-weight: 500;
+            margin: 1rem 0;
+            color: var(--primary);
+            background-color: rgba(67, 97, 238, 0.1);
+        }
+
+        .content-section h2 {
+            text-align: center;
+            margin-top: 0;
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        .content-section ol {
+            list-style-position: inside;
+            text-align: center;
+            padding: 0;
+        }
+
+        .content-section ol li {
+            margin-bottom: 1rem;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .features-list li {
+            background: var(--bg);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .app-footer {
+            background: #2b2d42;
+            color: #f8f9fa;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--primary-light);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-copyright {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .header-content,
+            .main-content {
+                width: min(100% - 2rem, 800px);
+            }
+            .desktop-nav {
+                display: none;
+            }
+            .converter-card,
+            .content-section {
+                padding: 1.75rem;
+            }
+            .card-title {
+                font-size: 1.75rem;
+            }
+            .card-subtitle {
+                max-width: 100%;
+                font-size: 1rem;
+            }
+            .format-options {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+            .format-btn {
+                max-width: 100%;
+            }
+            .hamburger-menu {
+                display: flex;
+            }
+            .app-footer {
+                display: block !important;
+            }
+        }
+
+        /* --- Page-Specific Layouts --- */
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            width: min(100% - 2rem, 1200px);
+            margin: 2rem auto;
+        }
+        .main-content > .widget {
+            width: min(100%, 800px);
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* All Tools Page */
+        .all-tools-page .page-header { text-align: center; margin-bottom: 2.5rem; }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .tool-card {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            background: var(--card-bg);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+            text-decoration: none;
+            color: var(--text);
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary);
+        }
+        .tool-card-icon { font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary); }
+        .tool-card h3 { margin: 0; font-size: 1.2rem; }
+        .tool-card p { margin: 0; color: var(--text-light); font-size: 0.9rem; line-height: 1.5; }
+
+        /* Single Post (item) & Static Page Layout */
+        .item-page .post-outer, .single-tool-page .post-outer {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+        }
+        .item-page .post-body, .single-tool-page .post-body {
+            max-width: 75ch;
+            margin: 0 auto;
+        }
+        .post-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .post-meta {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        /* Archive/Label Page Grid */
+        .archive-page .blog-posts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+        .archive-page .post-outer {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .archive-page .post-title {
+            font-size: 1.3rem;
+        }
+        .archive-page .post-body {
+            flex-grow: 1;
+        }
+        .archive-page .jump-link {
+            margin-top: 1rem;
+        }
+        .faq-section h2 { text-align: center; margin-bottom: 2rem; }
+        .faq-item {
+            background: var(--bg);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 1rem;
+        }
+        .faq-item h4 { margin: 0 0 0.5rem; }
+        .faq-item p { margin: 0; color: var(--text-light); }
+    ]]></b:skin>
+</head>
+
+<body>
+    <b:section id='body-schema' showaddelement='no'>
+      <b:widget id='HTML10' locked='true' title='JSON-LD Schema' type='HTML' version='2'>
+        <b:widget-settings>
+          <b:widget-setting name='content'>
+              <b:comment> Schema for Homepage </b:comment>
+              <b:if cond='data:blog.pageType == &quot;index&quot;'>
+                <script type='application/ld+json'>
+                {
+                  &quot;@context&quot;: &quot;https://schema.org&quot;,
+                  &quot;@type&quot;: &quot;WebSite&quot;,
+                  &quot;name&quot;: &quot;<data:blog.title.jsonEscaped/>&quot;,
+                  &quot;url&quot;: &quot;<data:blog.canonicalHomepageUrl/>&quot;,
+                  &quot;potentialAction&quot;: {
+                    &quot;@type&quot;: &quot;SearchAction&quot;,
+                    &quot;target&quot;: {
+                      &quot;@type&quot;: &quot;EntryPoint&quot;,
+                      &quot;urlTemplate&quot;: &quot;<data:blog.canonicalHomepageUrl/>search?q={search_term_string}&quot;
+                    },
+                    &quot;query-input&quot;: &quot;required name=search_term_string&quot;
+                  }
+                }
+                </script>
+              </b:if>
+
+              <b:comment> Schema for Static Pages (Tools) </b:comment>
+              <b:if cond='data:blog.pageType == &quot;static_page&quot;'>
+                <script type='application/ld+json'>
+                {
+                  &quot;@context&quot;: &quot;https://schema.org&quot;,
+                  &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+                  &quot;name&quot;: &quot;<data:blog.pageName.jsonEscaped/>&quot;,
+                  &quot;operatingSystem&quot;: &quot;Web&quot;,
+                  &quot;applicationCategory&quot;: &quot;MultimediaApplication&quot;,
+                  &quot;offers&quot;: {
+                    &quot;@type&quot;: &quot;Offer&quot;,
+                    &quot;price&quot;: &quot;0&quot;,
+                    &quot;priceCurrency&quot;: &quot;USD&quot;
+                  }
+                }
+                </script>
+              </b:if>
+
+              <b:comment> Schema for Blog Posts </b:comment>
+              <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                <b:loop values='data:posts' var='post'>
+                  <script type='application/ld+json'>
+                  {
+                    &quot;@context&quot;: &quot;https://schema.org&quot;,
+                    &quot;@type&quot;: &quot;BlogPosting&quot;,
+                    &quot;mainEntityOfPage&quot;: {
+                      &quot;@type&quot;: &quot;WebPage&quot;,
+                      &quot;@id&quot;: &quot;<data:post.canonicalUrl/>&quot;
+                    },
+                    &quot;headline&quot;: &quot;<data:post.title.jsonEscaped/>&quot;,
+                    &quot;datePublished&quot;: &quot;<data:post.timestampISO8601/>&quot;,
+                    &quot;author&quot;: {
+                      &quot;@type&quot;: &quot;Person&quot;,
+                      &quot;name&quot;: &quot;<data:post.author.jsonEscaped/>&quot;
+                    },
+                    &quot;publisher&quot;: {
+                      &quot;@type&quot;: &quot;Organization&quot;,
+                      &quot;name&quot;: &quot;<data:blog.title.jsonEscaped/>&quot;,
+                      &quot;logo&quot;: {
+                        &quot;@type&quot;: &quot;ImageObject&quot;,
+                        &quot;url&quot;: &quot;https://via.placeholder.com/600x60.png/4361ee/ffffff?text=<data:blog.title.jsonEscaped/>&quot;,
+                        &quot;width&quot;: 600,
+                        &quot;height&quot;: 60
+                      }
+                    },
+                    &quot;description&quot;: &quot;<data:post.snippet.jsonEscaped/>&quot;
+                  }
+                  </script>
+                </b:loop>
+              </b:if>
+
+              <b:comment> Breadcrumbs for all pages except homepage </b:comment>
+              <b:if cond='data:blog.pageType != &quot;index&quot;'>
+                <script type='application/ld+json'>
+                {
+                  &quot;@context&quot;: &quot;https://schema.org&quot;,
+                  &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+                  &quot;itemListElement&quot;: [{
+                    &quot;@type&quot;: &quot;ListItem&quot;,
+                    &quot;position&quot;: 1,
+                    &quot;name&quot;: &quot;Home&quot;,
+                    &quot;item&quot;: &quot;<data:blog.canonicalHomepageUrl/>&quot;
+                  },{
+                    &quot;@type&quot;: &quot;ListItem&quot;,
+                    &quot;position&quot;: 2,
+                    &quot;name&quot;: &quot;<data:blog.pageName.jsonEscaped/>&quot;
+                  }]
+                }
+                </script>
+              </b:if>
+          </b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+            <div style="display:none"><data:content/></div>
+        </b:includable>
+      </b:widget>
+    </b:section>
+    <div class='app-container'>
+        <!-- Header -->
+        <b:section class='header-section' id='header-section' maxwidgets='1' showaddelement='no'>
+          <b:widget id='Header1' locked='true' title='Page Header' type='Header' version='2'>
+            <b:includable id='main'>
+              <header class='app-header'>
+                <div class='header-content'>
+                  <a class='logo' expr:href='data:blog.homepageUrl'>
+                    <span class='logo-icon'>&#9835;</span>
+                    <span>YtMp3Tool</span>
+                  </a>
+                  <div class='header-actions'>
+                    <b:section class='desktop-nav' id='desktop-nav' maxwidgets='1' showaddelement='no' tag='nav'>
+                      <b:widget id='LinkList1' locked='false' title='Main Menu' type='LinkList' version='2'>
+                        <b:widget-settings>
+                          <b:widget-setting name='text-align'>left</b:widget-setting>
+                          <b:widget-setting name='links'>
+                            <b:widget-setting name='0'>
+                              <b:widget-setting name='name'>Home</b:widget-setting>
+                              <b:widget-setting name='target'>/</b:widget-setting>
+                            </b:widget-setting>
+                            <b:widget-setting name='1'>
+                              <b:widget-setting name='name'>All Tools</b:widget-setting>
+                              <b:widget-setting name='target'>/p/all-tools.html</b:widget-setting>
+                            </b:widget-setting>
+                            <b:widget-setting name='2'>
+                              <b:widget-setting name='name'>Blog</b:widget-setting>
+                              <b:widget-setting name='target'>/search/label/Blog</b:widget-setting>
+                            </b:widget-setting>
+                            <b:widget-setting name='3'>
+                              <b:widget-setting name='name'>Contact</b:widget-setting>
+                              <b:widget-setting name='target'>/p/contact-us.html</b:widget-setting>
+                            </b:widget-setting>
+                          </b:widget-setting>
+                        </b:widget-settings>
+                        <b:includable id='main'>
+                          <b:loop values='data:links' var='link'>
+                            <a expr:class='data:blog.url == data:link.target ? "active" : ""' expr:href='data:link.target'>
+                              <data:link.name/>
+                            </a>
+                          </b:loop>
+                        </b:includable>
+                      </b:widget>
+                    </b:section>
+                    <button aria-label='Toggle Theme' class='theme-toggle-btn' id='theme-toggle'>
+                      <svg class='sun-icon' fill='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12,18a6,6,0,1,1,6-6A6,6,0,0,1,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Z'/><path d='M12,4a1,1,0,0,1-1-1V2a1,1,0,0,1,2,0V3A1,1,0,0,1,12,4Z'/><path d='M21,13H20a1,1,0,0,1,0-2h1a1,1,0,0,1,0,2Z'/><path d='M4,13H3a1,1,0,0,1,0-2H4a1,1,0,0,1,0,2Z'/><path d='M12,22a1,1,0,0,1-1-1V20a1,1,0,0,1,2,0v1A1,1,0,0,1,12,22Z'/><path d='M6.34,7.76a1,1,0,0,1-.71-.29L4.22,6.05a1,1,0,0,1,1.42-1.42L7.05,6.05A1,1,0,0,1,6.34,7.76Z'/><path d='M19.78,19.07a1,1,0,0,1-.71-.29l-1.41-1.42a1,1,0,0,1,1.41-1.41l1.42,1.41A1,1,0,0,1,19.78,19.07Z'/><path d='M7.05,19.07a1,1,0,0,1-.7-.29L4.93,17.37a1,1,0,1,1,1.41-1.41l1.42,1.41A1,1,0,0,1,7.05,19.07Z'/><path d='M18.36,7.76a1,1,0,0,1-.7-.29,1,1,0,0,1,0-1.42l1.42-1.41a1,1,0,0,1,1.41,1.41l-1.41,1.42A1,1,0,0,1,18.36,7.76Z'/></svg>
+                      <svg class='moon-icon' fill='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12,21.5A9.5,9.5,0,0,1,2.5,12,9.5,9.5,0,0,1,12,2.5a1,1,0,0,0,1-1,1,1,0,0,0-1-1A11.5,11.5,0,0,0,.5,12,11.5,11.5,0,0,0,12,23.5a1,1,0,0,0,1-1,1,1,0,0,0-1-1Z'/></svg>
+                    </button>
+                    <button aria-label='Open navigation menu' class='hamburger-menu' id='hamburger-btn'>
+                      <div class='bar'/>
+                      <div class='bar'/>
+                      <div class='bar'/>
+                    </button>
+                  </div>
+                </div>
+              </header>
+              <nav class='mobile-nav' id='mobile-nav-panel'/>
+              <script type='text/javascript'>
+                //<![CDATA[
+                document.addEventListener('DOMContentLoaded', function() {
+                  // Hamburger Menu Logic
+                  var hamburgerBtn = document.getElementById('hamburger-btn');
+                  var mobileNavPanel = document.getElementById('mobile-nav-panel');
+                  if (hamburgerBtn && mobileNavPanel) {
+                    hamburgerBtn.addEventListener('click', function() {
+                      mobileNavPanel.classList.toggle('open');
+                      hamburgerBtn.classList.toggle('is-active');
+                    });
+                  }
+
+                  // Clone Desktop Nav to Mobile
+                  var desktopNav = document.querySelector('#desktop-nav .widget-content');
+                  if (desktopNav && mobileNavPanel) {
+                    mobileNavPanel.innerHTML = desktopNav.innerHTML;
+                  }
+                });
+                //]]>
+              </script>
+            </b:includable>
+          </b:widget>
+        </b:section>
+        <!-- Main Content -->
+        <b:tag class='main-content' name='main'>
+          <!-- Homepage Widgets -->
+          <b:if cond='data:blog.pageType == &quot;index&quot;'>
+            <b:section class='homepage-hero' id='homepage-hero' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML1' locked='false' title='Homepage Converter' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <div class='converter-card'>
+                      <div class='card-header'>
+                        <h1 class='card-title'>YouTube to MP3 &amp; MP4 Converter</h1>
+                        <p class='card-subtitle'>Transform videos into high-quality audio or video files in seconds.</p>
+                      </div>
+                      <div class='input-group'>
+                        <div class='input-wrapper'>
+                          <span class='input-icon'>&#9906;</span>
+                          <input aria-label='YouTube video URL' id='videoUrl' placeholder='Paste YouTube link here...' type='text'/>
+                        </div>
+                        <div class='format-options'>
+                          <button class='format-btn selected' data-format='mp3'><span class='format-icon'>🎵</span> <span>MP3 Audio</span></button>
+                          <button class='format-btn' data-format='1080'><span class='format-icon'>🎬</span> <span>MP4 Video (1080p)</span></button>
+                        </div>
+                        <button aria-label='Convert video' class='convert-btn' disabled='true' id='convertBtn'><span class='convert-icon'>&#10140;</span> <span>Convert Now</span></button>
+                      </div>
+                      <div id='button-container'/>
+                    </div>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='homepage-tools' id='homepage-tools' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML2' locked='false' title='Homepage Tools' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <section class='content-section'>
+                      <h2 style='text-align:center; margin-bottom: 2rem;'>Our Suite of Tools</h2>
+                      <div class='tools-grid'>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>🎵</div><h3>YouTube to MP3</h3><p>Convert any YouTube video to a high-quality MP3 audio file.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>🎬</div><h3>YouTube to MP4</h3><p>Download YouTube videos as MP4 files in up to 1080p HD quality.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>✂️</div><h3>YouTube Cutter</h3><p>Trim and cut your favorite YouTube videos to get just the part you need.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>🖼️</div><h3>Thumbnail Downloader</h3><p>Grab the high-resolution thumbnail from any YouTube video instantly.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>💬</div><h3>TikTok Downloader</h3><p>Save your favorite TikTok videos without the watermark.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>📸</div><h3>Instagram Downloader</h3><p>Download photos, videos, and stories from Instagram with ease.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>🐦</div><h3>Twitter Video Downloader</h3><p>Save videos and GIFs from Twitter directly to your device.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>👍</div><h3>Facebook Video Downloader</h3><p>Download public videos from Facebook in high definition.</p></a>
+                        <a href='#' class='tool-card'><div class='tool-card-icon'>➕</div><h3>And Many More...</h3><p>Explore our full collection of tools for all your media needs.</p></a>
+                      </div>
+                    </section>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='homepage-features' id='homepage-features' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML3' locked='false' title='Homepage Features' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <section class='content-section'>
+                      <h2>Why Choose YtMp3 Tool?</h2>
+                      <ul class='features-list'>
+                        <li>&#10004; Completely Free</li>
+                        <li>&#10004; High-Quality Downloads</li>
+                        <li>&#10004; Fast &amp; Easy</li>
+                        <li>&#10004; Safe &amp; Secure</li>
+                        <li>&#10004; Mobile Friendly</li>
+                        <li>&#10004; No Registration</li>
+                      </ul>
+                    </section>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='homepage-blog' id='homepage-blog' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='Blog3' locked='false' title='Latest Posts' type='Blog' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+                  <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+                  <b:widget-setting name='showCommentLink'>false</b:widget-setting>
+                  <b:widget-setting name='showAuthor'>false</b:widget-setting>
+                  <b:widget-setting name='showLabels'>false</b:widget-setting>
+                  <b:widget-setting name='showLocation'>false</b:widget-setting>
+                  <b:widget-setting name='showTimestamp'>false</b:widget-setting>
+                  <b:widget-setting name='postsPerAd'>0</b:widget-setting>
+                  <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+                  <b:widget-setting name='showReactions'>false</b:widget-setting>
+                  <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+                  <b:widget-setting name='numPosts'>3</b:widget-setting>
+                  <b:widget-setting name='showPostSnippets'>true</b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main' var='top'>
+                  <div class='blog-posts hfeed'>
+                    <b:include data='top' name='status-message'/>
+                    <b:loop values='data:posts' var='post'>
+                      <b:include data='post' name='post'/>
+                    </b:loop>
+                  </div>
+                </b:includable>
+              </b:widget>
+            </b:section>
+          </b:if>
+
+          <!-- Page-specific wrappers -->
+          <b:class cond='data:blog.pageType == &quot;archive&quot;' name='archive-page'/>
+          <b:class cond='data:blog.url == data:blog.canonicalHomepageUrl + &quot;p/all-tools.html&quot;' name='all-tools-page'/>
+          <b:class cond='data:blog.pageType == &quot;item&quot;' name='item-page'/>
+          <b:class cond='data:blog.pageType == &quot;static_page&quot; and data:blog.url != data:blog.canonicalHomepageUrl + &quot;p/all-tools.html&quot;' name='single-tool-page'/>
+
+          <!-- All Tools Page Layout -->
+          <b:if cond='data:blog.url == data:blog.canonicalHomepageUrl + &quot;p/all-tools.html&quot;'>
+            <b:section class='all-tools-heading' id='all-tools-heading' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML4' locked='false' title='All Tools Page Heading' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <div class='page-header'>
+                      <h1 class='card-title'>All Our Tools</h1>
+                      <p class='card-subtitle'>Explore our complete collection of free online tools to handle all your media conversion and download needs.</p>
+                    </div>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='all-tools-grid' id='all-tools-grid' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML5' locked='false' title='All Tools Grid' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <div class='tools-grid'>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>🎵</div><h3>YouTube to MP3</h3><p>Convert any YouTube video to a high-quality MP3 audio file.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>🎬</div><h3>YouTube to MP4</h3><p>Download YouTube videos as MP4 files in up to 1080p HD quality.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>✂️</div><h3>YouTube Cutter</h3><p>Trim and cut your favorite YouTube videos to get just the part you need.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>🖼️</div><h3>Thumbnail Downloader</h3><p>Grab the high-resolution thumbnail from any YouTube video instantly.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>💬</div><h3>TikTok Downloader</h3><p>Save your favorite TikTok videos without the watermark.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>📸</div><h3>Instagram Downloader</h3><p>Download photos, videos, and stories from Instagram with ease.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>🐦</div><h3>Twitter Video Downloader</h3><p>Save videos and GIFs from Twitter directly to your device.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>👍</div><h3>Facebook Video Downloader</h3><p>Download public videos from Facebook in high definition.</p></a>
+                      <a href='#' class='tool-card'><div class='tool-card-icon'>➕</div><h3>And Many More...</h3><p>Explore our full collection of tools for all your media needs.</p></a>
+                    </div>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+          </b:if>
+
+          <!-- Single Tool Page Layout (Static Pages) -->
+          <b:if cond='data:blog.pageType == &quot;static_page&quot; and data:blog.url != data:blog.canonicalHomepageUrl + &quot;p/all-tools.html&quot;'>
+            <b:section id='static-page-content' showaddelement='no'>
+              <b:widget id='Blog2' locked='true' title='Blog Posts' type='Blog' version='2'>
+                <b:includable id='main'><b:loop values='data:posts' var='post'><b:include data='post' name='post'/></b:loop></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='tool-page-converter' id='tool-page-converter' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML6' locked='false' title='Tool Page Converter' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <div class='converter-card'>
+                      <div class='input-group'>
+                        <div class='input-wrapper'>
+                          <span class='input-icon'>&#9906;</span>
+                          <input aria-label='YouTube video URL' id='videoUrl' placeholder='Paste link here...' type='text'/>
+                        </div>
+                        <div class='format-options'>
+                          <button class='format-btn selected' data-format='mp3'><span class='format-icon'>🎵</span> <span>MP3 Audio</span></button>
+                          <button class='format-btn' data-format='1080'><span class='format-icon'>🎬</span> <span>MP4 Video (1080p)</span></button>
+                        </div>
+                        <button aria-label='Convert video' class='convert-btn' disabled='true' id='convertBtn'><span class='convert-icon'>&#10140;</span> <span>Convert Now</span></button>
+                      </div>
+                      <div id='button-container'/>
+                    </div>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+            <b:section class='tool-page-faq' id='tool-page-faq' maxwidgets='1' showaddelement='yes'>
+              <b:widget id='HTML7' locked='false' title='Tool Page FAQ' type='HTML' version='2'>
+                <b:widget-settings>
+                  <b:widget-setting name='content'><![CDATA[
+                    <div class='content-section faq-section'>
+                      <h2>Frequently Asked Questions</h2>
+                      <div class='faq-item'>
+                        <h4>Is this service free?</h4>
+                        <p>Yes, our tool is completely free to use. There are no hidden charges or subscription fees.</p>
+                      </div>
+                      <div class='faq-item'>
+                        <h4>What is the maximum download quality?</h4>
+                        <p>We support downloading MP3s up to 320kbps and MP4s up to 1080p resolution, depending on the original video quality.</p>
+                      </div>
+                      <div class='faq-item'>
+                        <h4>Is it safe to use this tool?</h4>
+                        <p>Absolutely. We prioritize user security. Our website is scanned regularly for malware, and we do not store your download history.</p>
+                      </div>
+                    </div>
+                  ]]></b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main'><data:content/></b:includable>
+              </b:widget>
+            </b:section>
+          <b:else/>
+            <!-- Default Blog Post Display (Item and Archive) -->
+            <b:section id='main' showaddelement='no'>
+              <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='1'>
+                <b:includable id='main' var='top'>
+                  <b:if cond='data:blog.pageType in {&quot;item&quot;, &quot;archive&quot;}'>
+                    <div class='blog-posts hfeed'>
+                      <b:include data='top' name='status-message'/>
+                      <b:loop values='data:posts' var='post'>
+                        <b:include data='post' name='post'/>
+                      </b:loop>
+                    </div>
+                    <b:include name='nextprev'/>
+                  </b:if>
+                </b:includable>
+                <b:includable id='backlinkDeleteIcon' var='backlink'/>
+                <b:includable id='backlinks' var='post'/>
+                <b:includable id='comment-form' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <b:if cond='data:mobile'>
+      <h4 id='comment-post-message'>
+        <a expr:id='data:widget.instanceId + &quot;_comment-editor-toggle-link&quot;' href='javascript:void(0)'><data:postCommentMsg/></a></h4>
+      <p><data:blogCommentMessage/></p>
+      <data:blogTeamBlogMessage/>
+      <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+      <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' style='display: none' width='100%'/>
+    <b:else/>
+      <h4 id='comment-post-message'><data:postCommentMsg/></h4>
+      <p><data:blogCommentMessage/></p>
+      <data:blogTeamBlogMessage/>
+      <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+      <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    </b:if>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+                <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:top.deleteCommentMsg'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+                <b:includable id='comment_count_picker' var='post'>
+  <a class='comment-link' expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick'>
+    <data:post.commentLabelFull/>:
+  </a>
+</b:includable>
+                <b:includable id='comment_picker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threaded_comments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+                <b:includable id='comments' var='post'>
+  <div class='comments' id='comments'>
+    <a name='comments'/>
+    <b:if cond='data:post.allowComments'>
+      <h4><data:post.commentLabelFull/>:</h4>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <span class='paging-control-container'>
+          <b:if cond='data:post.hasOlderLinks'>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'><data:post.oldestLinkText/></a>
+              &#160;
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'><data:post.olderLinkText/></a>
+              &#160;
+          </b:if>
+
+          <data:post.commentRangeText/>
+
+          <b:if cond='data:post.hasNewerLinks'>
+            &#160;
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'><data:post.newerLinkText/></a>
+            &#160;
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'><data:post.newestLinkText/></a>
+          </b:if>
+        </span>
+      </b:if>
+
+      <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+        <dl expr:class='data:post.avatarIndentClass' id='comments-block'>
+          <b:loop values='data:post.comments' var='comment'>
+            <dt expr:class='&quot;comment-author &quot; + data:comment.authorClass' expr:id='data:comment.anchorName'>
+              <b:if cond='data:comment.favicon'>
+                <img expr:src='data:comment.favicon' height='16px' style='margin-bottom:-2px;' width='16px'/>
+              </b:if>
+              <a expr:name='data:comment.anchorName'/>
+              <b:if cond='data:blog.enabledCommentProfileImages'>
+                <data:comment.authorAvatarImage/>
+              </b:if>
+              <b:if cond='data:comment.authorUrl'>
+                <a expr:href='data:comment.authorUrl' rel='nofollow'><data:comment.author/></a>
+              <b:else/>
+                <data:comment.author/>
+              </b:if>
+              <data:commentPostedByMsg/>
+            </dt>
+            <dd class='comment-body' expr:id='data:widget.instanceId + data:comment.cmtBodyIdPostfix'>
+              <b:if cond='data:comment.isDeleted'>
+                <span class='deleted-comment'><data:comment.body/></span>
+              <b:else/>
+                <p>
+                  <data:comment.body/>
+                </p>
+              </b:if>
+            </dd>
+            <dd class='comment-footer'>
+              <span class='comment-timestamp'>
+                <a expr:href='data:comment.url' title='comment permalink'>
+                  <data:comment.timestamp/>
+                </a>
+                <b:include data='comment' name='commentDeleteIcon'/>
+              </span>
+            </dd>
+          </b:loop>
+        </dl>
+      </div>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <span class='paging-control-container'>
+          <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+            <data:post.oldestLinkText/>
+          </a>
+          <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+            <data:post.olderLinkText/>
+          </a>
+          &#160;
+          <data:post.commentRangeText/>
+          &#160;
+          <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+            <data:post.newerLinkText/>
+          </a>
+          <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+            <data:post.newestLinkText/>
+          </a>
+        </span>
+      </b:if>
+
+      <p class='comment-footer'>
+        <b:if cond='data:post.embedCommentForm'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='comment-form'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+        <b:elseif cond='data:post.allowComments'/>
+          <a expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick'><data:postCommentMsg/></a>
+        </b:if>
+      </p>
+    </b:if>
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='true' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+
+  </div>
+</b:includable>
+                <b:includable id='feedLinks'>
+  <b:if cond='data:blog.pageType != &quot;item&quot;'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:include cond='data:post.allowComments and data:post.feedLinks' data='post.feedLinks' name='feedLinksBody'/>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+                <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:feedLinksMsg/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+                <b:includable id='iframe_comments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+                <b:includable id='mobile-index-post' var='post'>
+  <div class='mobile-date-outer date-outer'>
+    <b:if cond='data:post.dateHeader'>
+      <div class='date-header'>
+        <span><data:post.dateHeader/></span>
+      </div>
+    </b:if>
+
+    <div class='mobile-post-outer'>
+      <a expr:href='data:post.url'>
+        <h3 class='mobile-index-title entry-title' itemprop='name'>
+          <data:post.title/>
+        </h3>
+
+        <div class='mobile-index-arrow'>&amp;rsaquo;</div>
+
+        <div class='mobile-index-contents'>
+          <b:if cond='data:post.thumbnailUrl'>
+            <div class='mobile-index-thumbnail'>
+              <div class='Image'>
+                <img expr:src='data:post.thumbnailUrl'/>
+              </div>
+            </div>
+          </b:if>
+
+          <div class='post-body'>
+            <b:if cond='data:post.snippet'><data:post.snippet/></b:if>
+          </div>
+        </div>
+
+        <div style='clear: both;'/>
+      </a>
+
+      <div class='mobile-index-comment'>
+        <b:include cond='data:blog.pageType != &quot;static_page&quot;                          and data:post.allowComments                          and data:post.numComments != 0' data='post' name='comment_count_picker'/>
+      </div>
+    </div>
+  </div>
+</b:includable>
+              </b:widget>
+            </b:section>
+          </b:if>
+        </b:tag>
+                <b:includable id='mobile-main' var='top'>
+    <!-- posts -->
+    <div class='blog-posts hfeed'>
+
+      <b:include data='top' name='status-message'/>
+
+      <b:if cond='data:blog.pageType == &quot;index&quot;'>
+        <b:loop values='data:posts' var='post'>
+          <b:include data='post' name='mobile-index-post'/>
+        </b:loop>
+      <b:else/>
+        <b:loop values='data:posts' var='post'>
+          <b:include data='post' name='mobile-post'/>
+        </b:loop>
+      </b:if>
+    </div>
+
+   <b:include name='mobile-nextprev'/>
+</b:includable>
+                <b:includable id='mobile-nextprev'>
+  <div class='blog-pager' id='blog-pager'>
+    <b:if cond='data:newerPageUrl'>
+      <div class='mobile-link-button' id='blog-pager-newer-link'>
+      <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:newerPageTitle'>&amp;lsaquo;</a>
+      </div>
+    </b:if>
+
+    <b:if cond='data:olderPageUrl'>
+      <div class='mobile-link-button' id='blog-pager-older-link'>
+      <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:olderPageTitle'>&amp;rsaquo;</a>
+      </div>
+    </b:if>
+
+    <div class='mobile-link-button' id='blog-pager-home-link'>
+    <a class='home-link' expr:href='data:blog.homepageUrl'><data:homeMsg/></a>
+    </div>
+
+    <div class='mobile-desktop-link'>
+      <a class='home-link' expr:href='data:desktopLinkUrl'><data:desktopLinkMsg/></a>
+    </div>
+
+  </div>
+  <div class='clear'/>
+</b:includable>
+                <b:includable id='mobile-post' var='post'>
+  <div class='date-outer'>
+    <b:if cond='data:post.dateHeader'>
+      <h2 class='date-header'><span><data:post.dateHeader/></span></h2>
+    </b:if>
+    <div class='date-posts'>
+      <div class='post-outer'>
+
+        <div class='post hentry uncustomized-post-template' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+          <b:if cond='data:post.thumbnailUrl'>
+            <meta expr:content='data:post.thumbnailUrl' itemprop='image_url'/>
+          </b:if>
+          <meta expr:content='data:blog.blogId' itemprop='blogId'/>
+          <meta expr:content='data:post.id' itemprop='postId'/>
+
+          <a expr:name='data:post.id'/>
+          <b:if cond='data:post.title'>
+            <h3 class='post-title entry-title' itemprop='name'>
+              <b:if cond='data:post.link'>
+                <a expr:href='data:post.link'><data:post.title/></a>
+              <b:elseif cond='data:post.url and data:blog.url != data:post.url'/>
+                <a expr:href='data:post.url'><data:post.title/></a>
+              <b:else/>
+                <data:post.title/>
+              </b:if>
+            </h3>
+          </b:if>
+
+          <div class='post-header'>
+            <div class='post-header-line-1'/>
+          </div>
+
+          <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id' itemprop='articleBody'>
+            <data:post.body/>
+            <div style='clear: both;'/> <!-- clear for photos floats -->
+          </div>
+
+          <div class='post-footer'>
+            <div class='post-footer-line post-footer-line-1'>
+              <span class='post-author vcard'>
+                <b:if cond='data:top.showAuthor'>
+                  <b:if cond='data:post.authorProfileUrl'>
+                    <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                      <meta expr:content='data:post.authorProfileUrl' itemprop='url'/>
+                      <a expr:href='data:post.authorProfileUrl' rel='author' title='author profile'>
+                        <span itemprop='name'><data:post.author/></span>
+                      </a>
+                    </span>
+                  <b:else/>
+                    <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                      <span itemprop='name'><data:post.author/></span>
+                    </span>
+                  </b:if>
+                </b:if>
+              </span>
+
+              <span class='post-timestamp'>
+                <b:if cond='data:top.showTimestamp'>
+                  <data:top.timestampLabel/>
+                  <b:if cond='data:post.url'>
+                    <meta expr:content='data:post.url.canonical' itemprop='url'/>
+                    <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'><abbr class='published' expr:title='data:post.timestampISO8601' itemprop='datePublished'><data:post.timestamp/></abbr></a>
+                  </b:if>
+                </b:if>
+              </span>
+
+              <span class='post-comment-link'>
+                <b:include cond='data:blog.pageType not in {&quot;item&quot;,&quot;static_page&quot;}                                  and data:post.allowComments' data='post' name='comment_count_picker'/>
+              </span>
+            </div>
+
+            <div class='post-footer-line post-footer-line-2'>
+              <b:if cond='data:top.showMobileShare'>
+                <div class='mobile-link-button goog-inline-block' id='mobile-share-button'>
+                  <a href='javascript:void(0);'><data:shareMsg/></a>
+                </div>
+              </b:if>
+            </div>
+
+          </div>
+        </div>
+
+        <b:include cond='data:blog.pageType in {&quot;static_page&quot;,&quot;item&quot;}' data='post' name='comment_picker'/>
+      </div>
+    </div>
+  </div>
+</b:includable>
+                <b:includable id='nextprev'>
+  <div class='blog-pager' id='blog-pager'>
+    <b:if cond='data:newerPageUrl'>
+      <span id='blog-pager-newer-link'>
+      <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:newerPageTitle'><data:newerPageTitle/></a>
+      </span>
+    </b:if>
+
+    <b:if cond='data:olderPageUrl'>
+      <span id='blog-pager-older-link'>
+      <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:olderPageTitle'><data:olderPageTitle/></a>
+      </span>
+    </b:if>
+
+    <a class='home-link' expr:href='data:blog.homepageUrl'><data:homeMsg/></a>
+
+    <b:if cond='data:mobileLinkUrl'>
+      <div class='blog-mobile-link'>
+        <a expr:href='data:mobileLinkUrl'><data:mobileLinkMsg/></a>
+      </div>
+    </b:if>
+
+  </div>
+  <div class='clear'/>
+</b:includable>
+                <b:includable id='post' var='post'>
+  <div class='post hentry uncustomized-post-template' itemprop='blogPost' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+    <b:if cond='data:post.firstImageUrl'>
+      <meta expr:content='data:post.firstImageUrl' itemprop='image_url'/>
+    </b:if>
+    <meta expr:content='data:blog.blogId' itemprop='blogId'/>
+    <meta expr:content='data:post.id' itemprop='postId'/>
+
+    <a expr:name='data:post.id'/>
+    <b:if cond='data:post.title'>
+      <h3 class='post-title entry-title' itemprop='name'>
+      <b:if cond='data:post.link or (data:post.url and data:blog.url != data:post.url)'>
+        <a expr:href='data:post.link ? data:post.link : data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+      </h3>
+    </b:if>
+
+    <div class='post-header'>
+    <div class='post-header-line-1'></div>
+    </div>
+
+    <!-- Then use the post body as the schema.org description, for good G+/FB snippeting. -->
+    <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id' expr:itemprop='(data:blog.metaDescription ? &quot;&quot; : &quot;description &quot;) + &quot;articleBody&quot;'>
+      <data:post.body/>
+      <div style='clear: both;'></div> <!-- clear for photos floats -->
+    </div>
+
+    <b:if cond='data:post.hasJumpLink'>
+      <div class='jump-link'>
+        <a expr:href='data:post.url + &quot;#more&quot;' expr:title='data:post.title'><data:post.jumpText/></a>
+      </div>
+    </b:if>
+
+    <div class='post-footer'>
+    <div class='post-footer-line post-footer-line-1'>
+      <span class='post-author vcard'>
+        <b:if cond='data:top.showAuthor'>
+          <data:top.authorLabel/>
+            <b:if cond='data:post.authorProfileUrl'>
+              <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                <meta expr:content='data:post.authorProfileUrl' itemprop='url'/>
+                <a class='g-profile' expr:href='data:post.authorProfileUrl' rel='author' title='author profile'>
+                  <span itemprop='name'><data:post.author/></span>
+                </a>
+              </span>
+            <b:else/>
+              <span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+                <span itemprop='name'><data:post.author/></span>
+              </span>
+            </b:if>
+        </b:if>
+      </span>
+
+      <span class='post-timestamp'>
+        <b:if cond='data:top.showTimestamp'>
+          <data:top.timestampLabel/>
+          <b:if cond='data:post.url'>
+            <meta expr:content='data:post.url.canonical' itemprop='url'/>
+            <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'><abbr class='published' expr:title='data:post.timestampISO8601' itemprop='datePublished'><data:post.timestamp/></abbr></a>
+          </b:if>
+        </b:if>
+      </span>
+
+      <span class='post-comment-link'>
+        <b:include cond='data:blog.pageType not in {&quot;item&quot;,&quot;static_page&quot;}                          and data:post.allowComments' data='post' name='comment_count_picker'/>
+      </span>
+
+      <span class='post-icons'>
+        <!-- email post links -->
+        <b:if cond='data:post.emailPostUrl'>
+          <span class='item-action'>
+          <a expr:href='data:post.emailPostUrl' expr:title='data:top.emailPostMsg'>
+            <img alt='' class='icon-action' height='13' src='https://resources.blogblog.com/img/icon18_email.gif' width='18'/>
+          </a>
+          </span>
+        </b:if>
+
+        <!-- quickedit pencil -->
+        <b:include data='post' name='postQuickEdit'/>
+      </span>
+
+      <!-- share buttons -->
+      <div class='post-share-buttons goog-inline-block'>
+        <b:include cond='data:post.sharePostUrl' data='post' name='shareButtons'/>
+      </div>
+
+      </div>
+
+      <div class='post-footer-line post-footer-line-2'>
+      <span class='post-labels'>
+        <b:if cond='data:top.showPostLabels and data:post.labels'>
+          <data:postLabelsLabel/>
+          <b:loop values='data:post.labels' var='label'>
+            <a expr:href='data:label.url' rel='tag'><data:label.name/></a><b:if cond='not data:label.isLast'>,</b:if>
+          </b:loop>
+        </b:if>
+      </span>
+      </div>
+
+      <div class='post-footer-line post-footer-line-3'>
+      <span class='post-location'>
+        <b:if cond='data:top.showLocation and data:post.location'>
+          <data:postLocationLabel/>
+          <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+        </b:if>
+      </span>
+      </div>
+      <b:if cond='data:post.authorAboutMe'>
+        <div class='author-profile' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+          <b:if cond='data:post.authorPhoto.url'>
+            <img expr:src='data:post.authorPhoto.url' itemprop='image' width='50px'/>
+          </b:if>
+          <div>
+            <a class='g-profile' expr:href='data:post.authorProfileUrl' itemprop='url' rel='author' title='author profile'>
+              <span itemprop='name'><data:post.author/></span>
+            </a>
+          </div>
+          <span itemprop='description'><data:post.authorAboutMe/></span>
+        </div>
+      </b:if>
+    </div>
+  </div>
+</b:includable>
+                <b:includable id='postQuickEdit' var='post'>
+  <b:if cond='data:post.editUrl'>
+    <span expr:class='&quot;item-control &quot; + data:post.adminClass'>
+      <a expr:href='data:post.editUrl' expr:title='data:top.editPostMsg'>
+        <img alt='' class='icon-action' height='18' src='https://resources.blogblog.com/img/icon18_edit_allbkg.gif' width='18'/>
+      </a>
+    </span>
+  </b:if>
+</b:includable>
+                <b:includable id='shareButtons' var='post'>
+  <b:if cond='data:top.showEmailButton'><a class='goog-inline-block share-button sb-email' expr:href='data:post.sharePostUrl + &quot;&amp;target=email&quot;' expr:title='data:top.emailThisMsg' target='_blank'><span class='share-button-link-text'><data:top.emailThisMsg/></span></a></b:if><b:if cond='data:top.showBlogThisButton'><a class='goog-inline-block share-button sb-blog' expr:href='data:post.sharePostUrl + &quot;&amp;target=blog&quot;' expr:onclick='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' expr:title='data:top.blogThisMsg' target='_blank'><span class='share-button-link-text'><data:top.blogThisMsg/></span></a></b:if><b:if cond='data:top.showTwitterButton'><a class='goog-inline-block share-button sb-twitter' expr:href='data:post.sharePostUrl + &quot;&amp;target=twitter&quot;' expr:title='data:top.shareToTwitterMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToTwitterMsg/></span></a></b:if><b:if cond='data:top.showFacebookButton'><a class='goog-inline-block share-button sb-facebook' expr:href='data:post.sharePostUrl + &quot;&amp;target=facebook&quot;' expr:onclick='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' expr:title='data:top.shareToFacebookMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToFacebookMsg/></span></a></b:if><b:if cond='data:top.showPinterestButton'><a class='goog-inline-block share-button sb-pinterest' expr:href='data:post.sharePostUrl + &quot;&amp;target=pinterest&quot;' expr:title='data:top.shareToPinterestMsg' target='_blank'><span class='share-button-link-text'><data:top.shareToPinterestMsg/></span></a></b:if>
+</b:includable>
+                <b:includable id='status-message'>
+  <b:if cond='data:navMessage'>
+  <div class='status-msg-wrap'>
+    <div class='status-msg-body'>
+      <data:navMessage/>
+    </div>
+    <div class='status-msg-border'>
+      <div class='status-msg-bg'>
+        <div class='status-msg-hidden'><data:navMessage/></div>
+      </div>
+    </div>
+  </div>
+  <div style='clear: both;'/>
+  </b:if>
+</b:includable>
+                <b:includable id='threaded-comment-form' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <b:if cond='data:mobile'>
+      <p><data:blogCommentMessage/></p>
+      <data:blogTeamBlogMessage/>
+      <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+      <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' style='display: none' width='100%'/>
+    <b:else/>
+      <p><data:blogCommentMessage/></p>
+      <data:blogTeamBlogMessage/>
+      <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+      <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    </b:if>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+                <b:includable id='threaded_comment_js' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+
+  <script type='text/javascript'>
+    (function() {
+      var items = <data:post.commentJso/>;
+      var msgs = <data:post.commentMsgs/>;
+      var config = <data:post.commentConfig/>;
+
+// <![CDATA[
+      var cursor = null;
+      if (items && items.length > 0) {
+        cursor = parseInt(items[items.length - 1].timestamp) + 1;
+      }
+
+      var bodyFromEntry = function(entry) {
+        var text = (entry &&
+                    ((entry.content && entry.content.$t) ||
+                     (entry.summary && entry.summary.$t))) ||
+            '';
+        if (entry && entry.gd$extendedProperty) {
+          for (var k in entry.gd$extendedProperty) {
+            if (entry.gd$extendedProperty[k].name == 'blogger.contentRemoved') {
+              return '<span class="deleted-comment">' + text + '</span>';
+            }
+          }
+        }
+        return text;
+      }
+
+      var parse = function(data) {
+        cursor = null;
+        var comments = [];
+        if (data && data.feed && data.feed.entry) {
+          for (var i = 0, entry; entry = data.feed.entry[i]; i++) {
+            var comment = {};
+            // comment ID, parsed out of the original id format
+            var id = /blog-(\d+).post-(\d+)/.exec(entry.id.$t);
+            comment.id = id ? id[2] : null;
+            comment.body = bodyFromEntry(entry);
+            comment.timestamp = Date.parse(entry.published.$t) + '';
+            if (entry.author && entry.author.constructor === Array) {
+              var auth = entry.author[0];
+              if (auth) {
+                comment.author = {
+                  name: (auth.name ? auth.name.$t : undefined),
+                  profileUrl: (auth.uri ? auth.uri.$t : undefined),
+                  avatarUrl: (auth.gd$image ? auth.gd$image.src : undefined)
+                };
+              }
+            }
+            if (entry.link) {
+              if (entry.link[2]) {
+                comment.link = comment.permalink = entry.link[2].href;
+              }
+              if (entry.link[3]) {
+                var pid = /.*comments\/default\/(\d+)\?.*/.exec(entry.link[3].href);
+                if (pid && pid[1]) {
+                  comment.parentId = pid[1];
+                }
+              }
+            }
+            comment.deleteclass = 'item-control blog-admin';
+            if (entry.gd$extendedProperty) {
+              for (var k in entry.gd$extendedProperty) {
+                if (entry.gd$extendedProperty[k].name == 'blogger.itemClass') {
+                  comment.deleteclass += ' ' + entry.gd$extendedProperty[k].value;
+                } else if (entry.gd$extendedProperty[k].name == 'blogger.displayTime') {
+                  comment.displayTime = entry.gd$extendedProperty[k].value;
+                }
+              }
+            }
+            comments.push(comment);
+          }
+        }
+        return comments;
+      };
+
+      var paginator = function(callback) {
+        if (hasMore()) {
+          var url = config.feed + '?alt=json&v=2&orderby=published&reverse=false&max-results=50';
+          if (cursor) {
+            url += '&published-min=' + new Date(cursor).toISOString();
+          }
+          window.bloggercomments = function(data) {
+            var parsed = parse(data);
+            cursor = parsed.length < 50 ? null
+                : parseInt(parsed[parsed.length - 1].timestamp) + 1
+            callback(parsed);
+            window.bloggercomments = null;
+          }
+          url += '&callback=bloggercomments';
+          var script = document.createElement('script');
+          script.type = 'text/javascript';
+          script.src = url;
+          document.getElementsByTagName('head')[0].appendChild(script);
+        }
+      };
+      var hasMore = function() {
+        return !!cursor;
+      };
+      var getMeta = function(key, comment) {
+        if ('iswriter' == key) {
+          var matches = !!comment.author
+              && comment.author.name == config.authorName
+              && comment.author.profileUrl == config.authorUrl;
+          return matches ? 'true' : '';
+        } else if ('deletelink' == key) {
+          return config.baseUri + '/comment/delete/'
+               + config.blogId + '/' + comment.id;
+        } else if ('deleteclass' == key) {
+          return comment.deleteclass;
+        }
+        return '';
+      };
+
+      var replybox = null;
+      var replyUrlParts = null;
+      var replyParent = undefined;
+
+      var onReply = function(commentId, domId) {
+        if (replybox == null) {
+          // lazily cache replybox, and adjust to suit this style:
+          replybox = document.getElementById('comment-editor');
+          if (replybox != null) {
+            replybox.height = '250px';
+            replybox.style.display = 'block';
+            replyUrlParts = replybox.src.split('#');
+          }
+        }
+        if (replybox && (commentId !== replyParent)) {
+          replybox.src = '';
+          document.getElementById(domId).insertBefore(replybox, null);
+          replybox.src = replyUrlParts[0]
+              + (commentId ? '&parentID=' + commentId : '')
+              + '#' + replyUrlParts[1];
+          replyParent = commentId;
+        }
+      };
+
+      var hash = (window.location.hash || '#').substring(1);
+      var startThread, targetComment;
+      if (/^comment-form_/.test(hash)) {
+        startThread = hash.substring('comment-form_'.length);
+      } else if (/^c[0-9]+$/.test(hash)) {
+        targetComment = hash.substring(1);
+      }
+
+      // Configure commenting API:
+      var configJso = {
+        'maxDepth': config.maxThreadDepth
+      };
+      var provider = {
+        'id': config.postId,
+        'data': items,
+        'loadNext': paginator,
+        'hasMore': hasMore,
+        'getMeta': getMeta,
+        'onReply': onReply,
+        'rendered': true,
+        'initComment': targetComment,
+        'initReplyThread': startThread,
+        'config': configJso,
+        'messages': msgs
+      };
+
+      var render = function() {
+        if (window.goog && window.goog.comments) {
+          var holder = document.getElementById('comment-holder');
+          window.goog.comments.render(holder, provider);
+        }
+      };
+
+      // render now, or queue to render when library loads:
+      if (window.goog && window.goog.comments) {
+        render();
+      } else {
+        window.goog = window.goog || {};
+        window.goog.comments = window.goog.comments || {};
+        window.goog.comments.loadQueue = window.goog.comments.loadQueue || [];
+        window.goog.comments.loadQueue.push(render);
+      }
+    })();
+// ]]>
+  </script>
+</b:includable>
+                <b:includable id='threaded_comments' var='post'>
+  <div class='comments' id='comments'>
+    <a name='comments'/>
+    <h4><data:post.commentLabelFull/>:</h4>
+
+    <div class='comments-content'>
+      <b:include cond='data:post.embedCommentForm' data='post' name='threaded_comment_js'/>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threaded-comment-form'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='true' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+
+    <div id='backlinks-container'>
+    <div expr:id='data:widget.instanceId + &quot;_backlinks-container&quot;'>
+    </div>
+    </div>
+  </div>
+</b:includable>
+              </b:widget>
+            </b:section>
+        </main>
+        <!-- Footer -->
+        <b:section class='footer' id='footer' tag='footer'>
+          <b:widget id='Text1' locked='false' title='Footer' type='Text' version='1'>
+            <b:widget-settings>
+              <b:widget-setting name='content'/>
+            </b:widget-settings>
+            <b:includable id='main'>
+                    <footer class='app-footer'>
+                        <div class='footer-links'>
+                            <a href='/p/disclaimer-legal.html'>Disclaimer / Legal</a>
+                            <a href='/p/contact-us.html'>Contact</a>
+                            <a href='/p/privacy-policy.html'>Privacy Policy</a>
+                        </div>
+                        <div class='footer-copyright'>
+                            <p>Copyright &#169; <script>document.write(new Date().getFullYear())</script> YtMp3 Tool. All Rights Reserved.</p>
+                            <p>This site is not affiliated with YouTube. We do not host any copyrighted material.</p>
+                        </div>
+                    </footer>
+                </b:includable>
+          </b:widget>
+        </b:section>
+    </div>
+    <!-- JavaScript for Mobile Menu -->
+    <script type='text/javascript'>
+        //<![CDATA[
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburgerBtn = document.getElementById('hamburger-btn');
+            const mobileNavPanel = document.getElementById('mobile-nav-panel');
+            if (hamburgerBtn && mobileNavPanel) {
+                hamburgerBtn.addEventListener('click', function() {
+                    mobileNavPanel.classList.toggle('open');
+                });
+            }
+        });
+        //]]>
+    </script>
+    <!-- Converter Tool Script -->
+    <script type='text/javascript'>
+        //<![CDATA[
+        document.addEventListener('DOMContentLoaded', function() {
+            const videoUrl = document.getElementById('videoUrl');
+            const convertBtn = document.getElementById('convertBtn');
+            if (!videoUrl || !convertBtn) return;
+
+            const formatBtns = document.querySelectorAll('.format-btn');
+            const buttonContainer = document.getElementById('button-container');
+            let selectedFormat = 'mp3';
+
+            function updateConvertButtonText() {
+                const convertText = convertBtn.querySelector('span:last-of-type');
+                if (videoUrl.value.trim()) {
+                    let formatText = selectedFormat.toUpperCase();
+                    if (selectedFormat === '1080') {
+                       formatText = 'MP4 (1080p)';
+                    }
+                    convertText.textContent = `Convert to ${formatText}`;
+                } else {
+                    convertText.textContent = 'Convert Now';
+                }
+            }
+
+            formatBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    formatBtns.forEach(b => b.classList.remove('selected'));
+                    this.classList.add('selected');
+                    selectedFormat = this.dataset.format;
+                    updateConvertButtonText();
+                });
+            });
+
+            videoUrl.addEventListener('input', function() {
+                const isValid = this.value.trim().length > 0;
+                convertBtn.disabled = !isValid;
+                updateConvertButtonText();
+            });
+
+            convertBtn.addEventListener('click', function() {
+                const url = videoUrl.value.trim();
+                if (!url) return;
+
+                buttonContainer.innerHTML = `<div class="status-message">Preparing your ${selectedFormat.toUpperCase()} download...</div>`;
+
+                const apiUrl = new URL('https://p.oceansaver.in/api/button/');
+                apiUrl.searchParams.set('url', url);
+                apiUrl.searchParams.set('f', selectedFormat);
+                apiUrl.searchParams.set('color', '4361ee');
+                apiUrl.searchParams.set('text', `Download ${selectedFormat.toUpperCase()}`);
+
+                const iframe = document.createElement('iframe');
+                iframe.className = 'api-button';
+                iframe.src = apiUrl.toString();
+                iframe.setAttribute('allow', 'autoplay; fullscreen');
+                iframe.setAttribute('frameborder', '0');
+
+                const urlDisplay = document.createElement('div');
+                urlDisplay.className = 'url-display';
+                try {
+                    urlDisplay.textContent = `Source: ${new URL(url).hostname.replace('www.', "")}`;
+                } catch {
+                    urlDisplay.textContent = 'Invalid URL provided';
+                }
+
+                buttonContainer.innerHTML = '';
+                buttonContainer.appendChild(iframe);
+                buttonContainer.appendChild(urlDisplay);
+            });
+        });
+        //]]>
+    </script>
+
+    <!-- Theme Toggler Script -->
+    <script type='text/javascript'>
+    //<![CDATA[
+    (function() {
+        var themeToggle = document.getElementById('theme-toggle');
+        var htmlEl = document.documentElement;
+
+        if (!themeToggle || !htmlEl) {
+            return;
+        }
+
+        function setTheme(theme) {
+            htmlEl.setAttribute('data-theme', theme);
+            try {
+                localStorage.setItem('theme', theme);
+            } catch (e) {
+                console.error("LocalStorage is not available.", e);
+            }
+        }
+
+        function toggleTheme() {
+            var currentTheme = htmlEl.getAttribute('data-theme');
+            var newTheme = (currentTheme === 'dark') ? 'light' : 'dark';
+            setTheme(newTheme);
+        }
+
+        themeToggle.addEventListener('click', toggleTheme);
+
+        // Set initial theme
+        var savedTheme;
+        try {
+            savedTheme = localStorage.getItem('theme');
+        } catch (e) {
+            // Silently fail if localStorage is not available
+        }
+
+        var prefersDark = window.matchMedia &amp;&amp; window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        if (savedTheme) {
+            setTheme(savedTheme);
+        } else if (prefersDark) {
+            setTheme('dark');
+        } else {
+            setTheme('light');
+        }
+    })();
+    //]]>
+    </script>
+</body>
+
+</html>
